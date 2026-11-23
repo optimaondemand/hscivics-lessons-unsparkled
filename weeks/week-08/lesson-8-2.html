@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.22 The Least Dangerous Branch, and Aristotle on Constitutions That Decay | HS Civics: U.S. Government Honors</title>
+<link rel="stylesheet" href="../../shared/gloss.css">
+<style>
+/* HS Civics U.S. Govt Honors: Master PDF stylesheet
+   Derived from Optima design-system.md. Used only for this print artifact;
+   Canvas-native deployment will use the skill's inline-style templates directly. */
+
+@page { size: letter; margin: 0.6in 0.7in; }
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1a2340;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.page { page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+
+.no-break { page-break-inside: avoid; }
+
+/* ===== Header / Footer (lesson & assignment pages) ===== */
+.oa-header {
+  background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;
+}
+.oa-header-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+.oa-wordmark { font-size: 22px; color: #ffffff; font-weight: 600; }
+.oa-tagline { font-size: 12px; color: #55c8e8; }
+.oa-course-name { font-size: 30px; color: #ffffff; margin-top: 6px; text-transform: uppercase; }
+
+.oa-metastrip {
+  background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;
+}
+.oa-metastrip .cell {
+  flex: 1; min-width: 140px; padding: 10px 16px; border-right: 1px solid #D0D9E8;
+}
+.oa-metastrip .cell:last-child { border-right: none; }
+.oa-metastrip .label { font-size: 10px; color: #6b7a99; margin-bottom: 3px; text-transform: uppercase; letter-spacing: .03em; }
+.oa-metastrip .value { font-size: 15px; color: #0e1c42; }
+.oa-metastrip .subvalue { font-size: 11px; color: #666; }
+
+.oa-body { padding: 18px 34px; }
+
+.oa-titlestrip {
+  background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px;
+  padding: 14px 20px; margin-bottom: 16px;
+  display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.oa-titlestrip .tt-left { min-width: 0; }
+.oa-titlestrip .kicker { font-size: 10px; color: #0e1c42; margin-bottom: 4px; text-transform: uppercase; }
+.oa-titlestrip .title { font-size: 20px; color: #0e1c42; }
+.oa-titlestrip .sub { font-size: 13px; color: #666; }
+
+.time-pill {
+  background: #C7922C; color: #fff; font-size: 13px; padding: 3px 12px;
+  border-radius: 10px; white-space: nowrap; flex-shrink: 0;
+}
+
+.oa-card {
+  background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px;
+  padding: 16px 20px; margin-bottom: 14px;
+}
+.oa-card.gold-top { border-top: 3px solid #C7922C; }
+.oa-card.navy-top { border-top: 3px solid #0E1C42; }
+.oa-card.teal-top { border-top: 3px solid #1B7A6E; }
+.oa-card.maroon-top { border-top: 3px solid #7A2048; }
+.oa-kicker { font-size: 10px; color: #c7922c; margin-bottom: 10px; text-transform: uppercase; letter-spacing: .03em; font-weight: 600; }
+
+.oa-lavender { background: #EEF1F8; border-radius: 8px; padding: 16px 20px; margin-bottom: 14px; }
+.oa-lavender.leftbar { border-left: 5px solid #0E1C42; border-radius: 6px; }
+
+.oa-callout-gold { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 6px; padding: 14px 20px; margin-bottom: 14px; }
+.oa-callout-help { background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 14px 20px; margin-bottom: 14px; }
+.oa-callout-warn { background: #FDECEC; border-left: 5px solid #C0392B; border-top: 3px solid #E74C3C; border-radius: 6px; padding: 14px 20px; margin-bottom: 14px; }
+.oa-callout-m365 { background: #FFF7E6; border-left: 5px solid #8A6D3B; border-radius: 6px; padding: 14px 20px; margin-bottom: 14px; }
+.oa-callout-widget { background: #EFEFEF; border-left: 5px solid #888; border-radius: 6px; padding: 12px 20px; margin-bottom: 14px; font-style: italic; }
+
+.oa-numbered { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+.oa-numbered .circ {
+  min-width: 24px; height: 24px; border-radius: 50%; background: #C7922C; color: #fff;
+  font-size: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.oa-numbered .circ.navy { background: #0E1C42; }
+
+.oa-source-block {
+  border-left: 4px solid #0E1C42; background: #F8F9FC; padding: 14px 18px; margin: 12px 0;
+  font-family: Georgia, "Times New Roman", serif; font-size: 15px; line-height: 1.65;
+}
+.oa-source-cite { font-size: 12px; color: #666; margin-top: 8px; font-style: italic; }
+
+.oa-question { margin-bottom: 14px; }
+.oa-question .qnum { font-weight: 700; color: #0e1c42; }
+.oa-mc-option { margin-left: 20px; }
+.oa-answer-key { background: #F4F6FA; border: 1px dashed #aaa; border-radius: 6px; padding: 10px 14px; font-size: 13px; color: #333; margin-top: 6px; }
+
+.oa-rubric-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 12.5px; }
+.oa-rubric-table th { background: #0E1C42; color: #fff; padding: 6px 8px; text-align: left; }
+.oa-rubric-table td { border: 1px solid #D0D9E8; padding: 6px 8px; vertical-align: top; }
+.oa-rubric-table tr:nth-child(even) td { background: #F4F6FA; }
+
+.oa-footer {
+  background: #0E1C42; border-top: 3px solid #55C8E8; padding: 12px 34px; text-align: center;
+}
+.oa-footer .l1 { font-size: 13px; color: #ffffff; }
+.oa-footer .l2 { font-size: 11px; color: rgba(255,255,255,0.65); }
+
+/* ===== Front matter / TOC ===== */
+.title-page { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 9.5in; text-align: center; }
+.title-page h1 { font-size: 34px; color: #0E1C42; margin-bottom: 6px; }
+.title-page h2 { font-size: 18px; color: #C7922C; font-weight: 400; margin-top: 0; }
+.title-page .badge { margin-top: 40px; font-size: 13px; color: #6b7a99; }
+.title-page .wordmark { font-size: 15px; letter-spacing: .1em; color: #55C8E8; font-weight: 600; margin-bottom: 26px; text-transform: uppercase; }
+.title-page .big-title { font-size: 34px; color: #0E1C42; margin: 0 0 10px 0; }
+.title-page .big-subtitle { font-size: 15px; color: #444; margin: 2px 0; }
+.title-page .title-divider { width: 120px; height: 2px; background: #C7922C; margin: 26px auto; }
+.title-page .title-tag { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #0E1C42; font-weight: 700; margin: 0 0 8px 0; }
+.title-page .title-note { font-size: 13px; color: #6b7a99; max-width: 5in; margin: 0 auto; }
+
+.toc h1 { color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; }
+.toc ul { list-style: none; padding-left: 0; }
+.toc li { margin-bottom: 4px; }
+.toc .toc-module { font-weight: 700; color: #0E1C42; margin-top: 16px; font-size: 16px; }
+.toc .toc-week { font-weight: 600; color: #0E1C42; margin-top: 10px; }
+.toc .toc-item { margin-left: 20px; font-size: 13.5px; }
+.toc a { color: #1a2340; text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+
+h1.section-head { color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 6px; margin-top: 0; }
+h2.sub-head { color: #0E1C42; margin-top: 26px; }
+
+.lesson-prose p { margin: 0 0 12px 0; }
+.lesson-prose .term { font-style: italic; }
+
+.week-divider {
+  background: #0E1C42; color: #fff; padding: 10px 24px; margin: 0 0 16px 0;
+  font-size: 13px; letter-spacing: .04em; text-transform: uppercase;
+}
+
+/* ===== Visual archetypes (Stage 6): inline HTML/CSS diagrams built on the design
+   tokens above, dropped into a lesson's prose where the content earns one. ===== */
+.oa-visual { background: #F8F9FC; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; margin: 16px 0; }
+.oa-visual-label { font-size: 11px; color: #6b7a99; text-transform: uppercase; letter-spacing: .03em; margin-bottom: 12px; }
+
+/* Timeline: a horizontal row of dated events, wraps to stacked cards on narrow screens. */
+.oa-timeline { display: flex; flex-wrap: wrap; gap: 10px; }
+.oa-timeline .tl-event { flex: 1; min-width: 150px; background: #FFFFFF; border: 1px solid #D0D9E8; border-top: 3px solid #C7922C; border-radius: 6px; padding: 10px 14px; }
+.oa-timeline .tl-date { font-size: 13px; color: #C7922C; font-weight: 700; margin-bottom: 4px; }
+.oa-timeline .tl-label { font-size: 14px; color: #0E1C42; font-weight: 600; margin-bottom: 4px; }
+.oa-timeline .tl-desc { font-size: 13px; color: #333; line-height: 1.45; }
+
+/* Ladder: stacked rungs, bottom rung first in the HTML (reads bottom-to-top like a real climb). */
+.oa-ladder { display: flex; flex-direction: column-reverse; gap: 6px; }
+.oa-ladder .rung { background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 5px solid #0E1C42; border-radius: 6px; padding: 8px 14px; display: flex; align-items: center; gap: 10px; }
+.oa-ladder .rung.top { border-left-color: #C7922C; background: #FDF3E3; }
+.oa-ladder .rung-title { font-size: 14px; color: #0E1C42; font-weight: 700; min-width: 130px; }
+.oa-ladder .rung-desc { font-size: 13px; color: #333; }
+
+/* Three-branch: a row of three labeled boxes with a shared "checks" note beneath. */
+.oa-branches { display: flex; flex-wrap: wrap; gap: 12px; }
+.oa-branches .branch { flex: 1; min-width: 160px; background: #FFFFFF; border: 1px solid #D0D9E8; border-top: 4px solid #0E1C42; border-radius: 8px; padding: 12px 14px; }
+.oa-branches .branch-title { font-size: 15px; color: #0E1C42; font-weight: 700; margin-bottom: 6px; }
+.oa-branches .branch-desc { font-size: 13.5px; color: #333; line-height: 1.45; }
+.oa-branches .branch-check { font-size: 12px; color: #6b7a99; margin-top: 8px; border-top: 1px dashed #D0D9E8; padding-top: 6px; }
+
+/* Comparison: two (or three) columns side by side under a shared header row. */
+.oa-compare { display: flex; flex-wrap: wrap; gap: 12px; }
+.oa-compare .col { flex: 1; min-width: 180px; background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; overflow: hidden; }
+.oa-compare .col-head { background: #0E1C42; color: #fff; font-size: 13px; padding: 8px 14px; }
+.oa-compare .col.emphasis .col-head { background: #C7922C; }
+.oa-compare .col-body { padding: 10px 14px; }
+.oa-compare .col-row { font-size: 13.5px; color: #333; padding: 6px 0; border-bottom: 1px solid #EEF1F8; }
+.oa-compare .col-row:last-child { border-bottom: none; }
+
+/* Annotated mockup: a bordered frame with labeled callout rows, for a document/structure diagram. */
+.oa-mockup { background: #FFFFFF; border: 2px solid #0E1C42; border-radius: 8px; padding: 14px 18px; }
+.oa-mockup .mockup-row { display: flex; align-items: flex-start; gap: 10px; padding: 6px 0; border-bottom: 1px dashed #D0D9E8; }
+.oa-mockup .mockup-row:last-child { border-bottom: none; }
+.oa-mockup .mockup-tag { background: #EEF1F8; color: #0E1C42; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px; white-space: nowrap; }
+.oa-mockup .mockup-text { font-size: 13.5px; color: #333; line-height: 1.45; }
+
+/* Commit-then-reveal: <details> styled to match the callout family. The visible <summary>
+   always carries the instruction; the hidden panel holds only the check/answer. */
+.oa-reveal { background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 14px 0; }
+.oa-reveal summary { font-size: 15px; color: #0E1C42; cursor: pointer; }
+.oa-reveal summary::marker { color: #C7922C; }
+.oa-reveal .reveal-body { font-size: 14px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8; }
+
+/* In-page widget palette (optima-lesson-format references/widgets.md). Emitted once per lesson
+   page that contains .optima-widget. Do not hand-edit generated pages; edit this file. */
+.optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; font-style: normal; }
+.widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; text-transform: uppercase; }
+.widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+.widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+.widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+.widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+.widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+.widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+.widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+.widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+.widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+.widget-feedback.show { display: block; }
+.row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+.row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+.row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+.widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+.widget-reset:hover { background: #FDF3E3; }
+.ow-scale .widget-options { justify-content: space-between; }
+.ow-scale .widget-options button { flex: 1; text-align: center; }
+.ow-seq-items { flex-direction: column; }
+.ow-seq-items button { text-align: left; width: 100%; line-height: 1.45; }
+.seq-badge { display: inline-block; background: #0E1C42; color: #FFFFFF; border-radius: 50%; width: 22px; height: 22px; line-height: 22px; text-align: center; font-size: 12px; margin-right: 8px; }
+.widget-feedback.bad { border-left-color: #C0392B; }
+.ow-cards { display: flex; flex-wrap: wrap; gap: 12px; }
+.ow-card-wrap { flex: 1 1 200px; min-width: 180px; }
+.ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; min-height: 84px; display: flex; align-items: center; justify-content: center; flex-direction: column; }
+.ow-flip:hover, .ow-flip:focus { border-color: #55C8E8; outline: none; }
+.ow-flip .ow-flip-back { display: none; color: #1a2340; }
+.ow-flip.flipped .ow-flip-front { display: none; }
+.ow-flip.flipped .ow-flip-back { display: block; }
+.ow-flip-hint { font-size: 11px; color: #6b7a99; margin-top: 6px; }
+.ow-flip.flipped .ow-flip-hint { display: none; }
+
+</style>
+</head>
+<body>
+<div class="oa-header">
+    <div class="oa-header-row"><div style="width:36px; height:36px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online" style="width:32px; height:26px; object-fit:contain;" /></div><div class="oa-wordmark">Optima Academy Online</div></div>
+    <div class="oa-course-name">HS Civics: U.S. Government Honors</div>
+  </div>
+  <div class="oa-metastrip">
+    <div class="cell"><div class="label">Quarter</div><div class="value">Quarter 1</div></div><div class="cell"><div class="label">Module</div><div class="value">Module 4</div><div class="subvalue">Constitutional Convention & Federalist Papers</div></div>
+    <div class="cell"><div class="label">Lesson</div><div class="value">Lesson 4.22</div></div>
+    <div class="cell"><div class="label">Anchor Text</div><div class="value" style="font-style:italic;">The Federalist</div><div class="subvalue">No. 78, Hamilton; <em>Politics</em>, Aristotle</div></div>
+    
+  </div>
+  <div class="oa-body">
+    <div class="oa-titlestrip"><div class="tt-left"><div class="kicker">Lesson 4.22</div><div class="title">The Least Dangerous Branch, and Aristotle on Constitutions That Decay</div></div><span class="time-pill">15 min</span></div>
+    <div class="oa-glossary-box"><div class="oa-kicker">Glossary of Subject Vocabulary</div><p style="font-size:13px; color:#555; margin:2px 0 10px;">A few words below are worth reviewing before you read.</p><div class="gloss-entry"><span class="gloss-term">aristocracy</span><span class="gloss-def">In the classical sense, rule by the best or most virtuous few, governing for the community's good; its corrupt form is oligarchy.</span></div><div class="gloss-entry"><span class="gloss-term">demagogue</span><span class="gloss-pron">DEM-uh-gog</span> <button class="gloss-speak" onclick="speakGloss(event,'demagogue, DEM-uh-gog')" aria-label="Hear pronunciation">&#128266;</button><span class="gloss-def">A leader who gains power by appealing to popular emotions and prejudices rather than by reasoned argument, often at the expense of sound policy.</span></div><div class="gloss-entry"><span class="gloss-term">judicial review</span><span class="gloss-def">The power of courts to declare a law or government action unconstitutional and therefore void.</span></div><div class="gloss-entry"><span class="gloss-term">life tenure</span><span class="gloss-def">The arrangement by which federal judges hold their offices for as long as they exhibit good behavior, rather than for a fixed term, to protect their independence.</span></div><div class="gloss-entry"><span class="gloss-term">monarchy</span><span class="gloss-def">Rule by a single hereditary ruler, such as a king or queen.</span></div><div class="gloss-entry"><span class="gloss-term">polity</span><span class="gloss-pron">PAH-lih-tee</span> <button class="gloss-speak" onclick="speakGloss(event,'polity, PAH-lih-tee')" aria-label="Hear pronunciation">&#128266;</button><span class="gloss-def">In Aristotle's technical sense, the good form of rule by the many, governing for the common good; its corrupt form is pure democracy understood as mob rule.</span></div><div class="gloss-entry"><span class="gloss-term">tyranny</span><span class="gloss-def">In the classical sense, the corrupt form of one-person rule: a ruler who governs for his own benefit rather than the community's good.</span></div></div>
+
+
+    <div class="oa-card gold-top">
+      <div class="oa-kicker">&#128214; What You Are Reading Today</div>
+      <p><strong>Topic:</strong> Hamilton's case for an independent judiciary; written fifteen years before any American court actually struck down a federal law, but already arguing for the power to do so. Then Aristotle, writing over two thousand years earlier, on why constitutions decay, and what kind of failure the framers were most afraid of repeating.</p>
+    </div>
+
+    <div class="oa-card">
+      <div class="oa-kicker">&#127919; By the End of This Lesson You Will Be Able To&hellip;</div>
+      <div class="oa-numbered"><div class="circ">1</div><div>Explain Hamilton's argument that the judiciary is the "least dangerous" branch because it controls neither the sword nor the purse, only judgment.</div></div>
+      <div class="oa-numbered"><div class="circ">2</div><div>Explain Hamilton's case for life tenure and secure salaries as protections for judicial independence, and connect this argument to the theoretical foundation of judicial review before <em>Marbury v. Madison</em> made it a working practice.</div></div>
+      <div class="oa-numbered"><div class="circ">3</div><div>State Aristotle's six-part typology of constitutions from the <em>Politics</em>, and explain his account of what typically causes a constitution to change or collapse.</div></div>
+    </div>
+
+    <div class="oa-card lesson-prose">
+      <p>Alexander Hamilton did not live to see the argument of <em>Federalist</em> No. 78 vindicated in practice. He wrote the essay in 1788, defending the proposed judiciary's design against critics who worried that unelected judges, serving for life, posed a threat to republican self-government. It was not until 1803, in <em>Marbury v. Madison</em>, that the Supreme Court actually exercised the power Hamilton describes here; striking down an act of Congress as unconstitutional, establishing in practice what is now called <strong class="term-subject" tabindex="0">judicial review<span class="gloss-tip">The power of courts to declare a law or government action unconstitutional and therefore void.</span></strong>, the power of courts to declare a law void when it conflicts with the Constitution. Chief Justice John Marshall's opinion in that case is often treated as the founding moment of American judicial review. But the theoretical foundation for that power was already fully articulated fifteen years earlier, in the essay you'll read tomorrow. Reading No. 78 is, in a sense, reading the argument for judicial review before anyone had actually used it.</p>
+
+      <h2 class="sub-head" style="font-size:17px; margin-top:20px;">Neither the Sword Nor the Purse</h2>
+      <p>Hamilton's essay opens by comparing the three branches of the proposed government according to what each one actually controls. The executive, he observes, "holds the sword of the community": command of the military and the enforcement power of the state. The legislature "commands the purse": the power to tax, spend, and write the laws that govern every citizen's rights and duties. The judiciary, by contrast, has "no influence over either the sword or the purse; no direction either of the strength or of the wealth of the society." It can order nothing enforced and appropriate nothing spent. Hamilton's famous formulation is that the judiciary has "neither Force nor Will, but merely judgment," and must depend on the executive branch even to carry out its own rulings. From this comparison he draws his central claim: of the three departments, the judiciary "will always be the least dangerous to the political rights of the constitution," precisely because it is structurally the weakest, least equipped to act aggressively against the other branches or against the people.</p>
+
+      <p>This claim does real argumentative work. Hamilton's critics worried that unelected judges serving for life were a standing danger to republican liberty; an unaccountable aristocracy in robes. Hamilton's response is not to deny that judges hold significant power, but to reframe the comparison: whatever risk an independent judiciary poses, it is a smaller risk than either an executive with unchecked command of force or a legislature with unchecked command of money and lawmaking. The real danger, Hamilton argues, would come not from judicial independence itself but from the judiciary losing that independence and becoming an extension of one of the other, genuinely dangerous branches.</p>
+
+      <h2 class="sub-head" style="font-size:17px; margin-top:20px;">Life Tenure and Secure Pay, as a Safeguard</h2>
+      <p>Because the judiciary is naturally the weakest branch, Hamilton argues, it needs the strongest possible institutional protection to keep it independent of the other two. This is his case for <strong class="term-subject" tabindex="0">life tenure<span class="gloss-tip">The arrangement by which federal judges hold their offices for as long as they exhibit good behavior, rather than for a fixed term, to protect their independence.</span></strong>; judges serving "during good behaviour," removable only for genuine misconduct, not at the pleasure of whoever appointed them or whoever currently controls Congress. If judges held office only for a fixed term, or served at the will of the president or Congress, Hamilton warns, they would face constant pressure to rule in ways that pleased whichever branch controlled their reappointment or their livelihood; exactly the kind of dependency that would destroy the judiciary's usefulness as a check on the other branches. He extends this logic to judicial salaries as well: a legislature that could reduce a judge's pay at will would hold real leverage over that judge's decisions, so the Constitution guards judicial compensation from being diminished during a judge's time in office. Life tenure and secure pay are not perks, in Hamilton's argument; they are the specific mechanisms that let a structurally weak branch resist pressure from the two genuinely powerful ones.</p>
+
+      <div class="optima-widget ow-select">
+        <div class="widget-kicker">&#9889; Try it &middot; Which safeguard is this?</div>
+        <div class="widget-question">Two protections keep the judiciary independent. For each case, name the protection, or say that it is something else.</div>
+
+        <div class="widget-row" data-correct="1" data-fb="Right. Judges serving during good behavior can be removed only for genuine misconduct, not at the pleasure of whoever appointed them." data-hint="The judge holds the post as long as conduct is good. Which protection is about keeping the office?">
+          <div class="widget-row-prompt">1. Judges serve during good behavior and cannot be removed at the pleasure of whoever appointed them.</div>
+          <div class="widget-options">
+            <button data-choice="0">Secure pay</button>
+            <button data-choice="1">Life tenure</button>
+            <button data-choice="2">Neither: a different power</button>
+          </div>
+        </div>
+
+        <div class="widget-row" data-correct="0" data-fb="Right. A legislature that could cut a judge's pay at will would hold leverage over the judge's decisions, so compensation is guarded." data-hint="This one is about money, not the office. Which protection guards the judge's livelihood?">
+          <div class="widget-row-prompt">2. A legislature may not reduce a judge's compensation while the judge is in office.</div>
+          <div class="widget-options">
+            <button data-choice="0">Secure pay</button>
+            <button data-choice="1">Life tenure</button>
+            <button data-choice="2">Neither: a different power</button>
+          </div>
+        </div>
+
+        <div class="widget-row" data-correct="2" data-fb="Right. That is judicial review, an exercise of the judiciary's power. It is not a protection for the judges' independence." data-hint="Ask whether this shields the judge from pressure, or whether it is something the judge does. Is it a protection at all?">
+          <div class="widget-row-prompt">3. A judge refuses to apply a statute that conflicts with the Constitution.</div>
+          <div class="widget-options">
+            <button data-choice="0">Secure pay</button>
+            <button data-choice="1">Life tenure</button>
+            <button data-choice="2">Neither: a different power</button>
+          </div>
+        </div>
+
+        <div class="widget-row" data-correct="1" data-fb="Right. A judge who cannot lose the office for ruling against the executive can rule on the law without fear of removal." data-hint="The fear here is losing the job itself. Which protection removes that fear?">
+          <div class="widget-row-prompt">4. A judge who rules against the president does not have to fear losing the office for it.</div>
+          <div class="widget-options">
+            <button data-choice="0">Secure pay</button>
+            <button data-choice="1">Life tenure</button>
+            <button data-choice="2">Neither: a different power</button>
+          </div>
+        </div>
+
+        <button class="widget-reset">Reset</button>
+      </div>
+
+      <p>Hamilton then makes the argument for judicial review itself, years before any court used it. If the Constitution is the fundamental law, superior to any ordinary statute Congress might pass, then a law that conflicts with the Constitution cannot be valid law at all, and someone must have the authority to say so in a specific case. Hamilton argues this authority naturally belongs to the courts, whose whole function is interpreting law and applying it to specific cases. This does not mean, he is careful to add, that the judiciary is somehow superior to the legislature; it means that the Constitution (the people's fundamental law) is superior to both, and where an ordinary statute conflicts with it, judges are bound to follow the higher law. This is precisely the reasoning John Marshall would echo, nearly word for word in spirit, when the Supreme Court actually struck down a federal statute for the first time in 1803.</p>
+
+      <h2 class="sub-head" style="font-size:17px; margin-top:20px;">Aristotle's Map of Constitutions</h2>
+      <p>Turn now to a much older text, one both Hamilton and Madison had studied closely: Aristotle's <em>Politics</em>, written in Athens in the fourth century BC as a systematic study of how cities are actually governed and how they ought to be. In Book III and carried forward into Books IV and V, Aristotle lays out a typology of constitutions that organizes them along two axes: how many people rule (one, few, or many), and whether that rule serves the common good or only the private advantage of the rulers.</p>
+
+      <p>Rule by one, aiming at the common good, Aristotle calls <strong class="term-subject" tabindex="0">monarchy<span class="gloss-tip">Rule by a single hereditary ruler, such as a king or queen.</span></strong>; rule by one aiming only at the ruler's private advantage he calls <strong class="term-subject" tabindex="0">tyranny<span class="gloss-tip">In the classical sense, the corrupt form of one-person rule: a ruler who governs for his own benefit rather than the community's good.</span></strong>; monarchy's corrupt twin. Rule by a few, aiming at the common good, he calls <strong class="term-subject" tabindex="0">aristocracy<span class="gloss-tip">In the classical sense, rule by the best or most virtuous few, governing for the community's good; its corrupt form is oligarchy.</span></strong> (literally, from the Greek, "rule of the best"); rule by a few aiming only at their own advantage he calls oligarchy, rule by and for the wealthy few. Rule by the many, aiming at the common good, Aristotle calls <strong class="term-subject" tabindex="0">polity<span class="gloss-tip">In Aristotle's technical sense, the good form of rule by the many, governing for the common good; its corrupt form is pure democracy understood as mob rule. <button class="gloss-speak" onclick="speakGloss(event,'polity, PAH-lih-tee')" aria-label="Hear pronunciation">&#128266;</button></span></strong>; a term distinct from simple "democracy" in his usage; rule by the many aiming only at the advantage of the poor majority, at the expense of the whole community's good, he calls, in his own more critical usage, a corrupted democracy, closer to what we might call mob rule. Six constitutions in all, arranged in three matched pairs, each pair distinguished not by who rules but by whether that rule serves everyone or only the rulers themselves.</p>
+
+      <div class="optima-widget">
+        <div class="widget-kicker">&#9889; Tap to reveal &middot; Good form, corrupt twin</div>
+        <div class="widget-question">For each number of rulers, name the good form and its corrupt twin, then tap the card to check yourself.</div>
+        <div class="ow-cards">
+          <div class="ow-card-wrap">
+            <div class="ow-flip" tabindex="0">
+              <div class="ow-flip-front" style="font-size:18px;color:#0E1C42;">Rule by one<div class="ow-flip-hint">Tap to reveal</div></div>
+              <div class="ow-flip-back" style="font-size:14.5px;line-height:1.5;">Aimed at the common good: monarchy. Aimed only at the ruler's own advantage: tyranny.</div>
+            </div>
+            <button class="widget-reset">Reset</button>
+          </div>
+          <div class="ow-card-wrap">
+            <div class="ow-flip" tabindex="0">
+              <div class="ow-flip-front" style="font-size:18px;color:#0E1C42;">Rule by the few<div class="ow-flip-hint">Tap to reveal</div></div>
+              <div class="ow-flip-back" style="font-size:14.5px;line-height:1.5;">Aimed at the common good: aristocracy, "rule of the best." Aimed only at the rulers' own advantage: oligarchy, rule by and for the wealthy few.</div>
+            </div>
+            <button class="widget-reset">Reset</button>
+          </div>
+          <div class="ow-card-wrap">
+            <div class="ow-flip" tabindex="0">
+              <div class="ow-flip-front" style="font-size:18px;color:#0E1C42;">Rule by the many<div class="ow-flip-hint">Tap to reveal</div></div>
+              <div class="ow-flip-back" style="font-size:14.5px;line-height:1.5;">Aimed at the common good: polity. Aimed only at the advantage of the poor majority: a corrupted democracy, closer to mob rule.</div>
+            </div>
+            <button class="widget-reset">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <p>This typology is not just a classification exercise. It carries a warning built into its structure: every one of the three "good" forms sits directly beside a corrupted version of itself, separated only by whether power is used for the common good or turned toward private or factional advantage. Aristotle's point is that no single form of government is safe simply by virtue of its structure; a monarchy can decay into tyranny, an aristocracy into oligarchy, a polity into mob rule, if the persons or groups holding power stop governing for the whole community and start governing for themselves.</p>
+
+    </div>
+
+    <div class="oa-callout-widget" style="background:#fff; border:1px solid #D0D9E8; border-left:5px solid #7A2048; border-radius:6px; padding:14px 16px; font-style:normal;">
+      <div class="oa-kicker" style="color:#7A2048;">Interactive: Name the Constitution</div>
+      <p>Six descriptions, six cells. Count who rules, ask whom the rule serves, and tap where each belongs.</p>
+      <div style="position:relative; width:100%; max-width:900px; margin:10px auto 4px;">
+        <iframe src="../../widgets/aristotle-six-constitutions.html" title="Name the Constitution" style="width:100%; height:700px; border:1px solid #D0D9E8; border-radius:8px;" loading="lazy"></iframe>
+      </div>
+      <p style="font-size:12px; color:#6b7a99; margin-top:6px;">If the activity above does not load, <a href="../../widgets/aristotle-six-constitutions.html" target="_blank" rel="noopener">open it in a new tab</a>.</p>
+    </div>
+
+    <div class="oa-card lesson-prose">
+
+      <h2 class="sub-head" style="font-size:17px; margin-top:20px;">Why Constitutions Actually Fall Apart</h2>
+      <p>In Book V, Aristotle turns from classifying constitutions to explaining what causes them to change or collapse, and his answer centers on a single recurring cause: a perceived mismatch between political power and honor on one side, and merit or contribution on the other. Revolutions and constitutional collapse, Aristotle argues, generally arise "from a desire of equality," when people who consider themselves equal to others find themselves receiving less than an equal share of office, honor, or advantage, or, just as dangerously, from a desire for superiority, when people who consider themselves superior in merit or contribution find themselves treated as merely equal, or worse, subordinate. Both oligarchies and democracies, in Aristotle's analysis, are vulnerable to this same underlying dynamic: whichever group holds power tends, over time, to press its advantage further than justice warrants, provoking the resentment of those left out, until the excluded group's sense of injustice becomes strong enough to overturn the existing order, often replacing one imbalance with its opposite rather than achieving genuine balance.</p>
+
+      <p>Notice how close this is to a concern running through Hamilton's essays and Madison's alike. Aristotle worried that a democracy's majority, left unchecked, would eventually govern for its own advantage rather than the whole community's good, tipping a polity into mob rule; he worried, in the same breath, that an oligarchy's wealthy few would do exactly the same thing in the other direction, tipping an aristocracy into naked rule by and for the rich. The founders inherited this same worry in a different vocabulary. Madison's fear of majority faction in <em>Federalist</em> No. 10 is, in substance, Aristotle's fear of democracy decaying into mob rule. Hamilton's insistence, in No. 78, on an independent judiciary answerable to the Constitution rather than to any momentary majority or any single powerful branch is a structural answer to the same underlying problem Aristotle diagnosed: unchecked power, whether held by one, by a few, or by the many, tends over time to bend government away from the common good and toward the advantage of whoever holds it. Checks and balances, separation of powers, and an independent judiciary are not just clever engineering. They are the founders' considered response to a pattern of constitutional decay that Aristotle had already mapped out more than two thousand years before Philadelphia.</p>
+    </div>
+
+    <div class="oa-card maroon-top">
+      <div class="oa-kicker">&#129504; Memory Work</div>
+      <p style="font-size:13px; color:#555; margin:2px 0 10px;">Commit these to memory. Each is tied to a story you have just read.</p>
+      <div class="oa-numbered"><div class="circ navy">1</div><div><strong><em>Federalist</em> No. 68, 1788 &ndash; Hamilton on the Electoral College.</strong> Electors, chosen by the states and meeting separately, would combine popular input with deliberative judgment and resist foreign corruption.</div></div>
+      <div class="oa-numbered"><div class="circ navy">2</div><div><strong><em>Federalist</em> No. 78 &ndash; "the least dangerous branch."</strong> The judiciary controls neither the sword nor the purse, only judgment, so it needs the strongest protection: life tenure and secure pay.</div></div>
+      <div class="oa-numbered"><div class="circ navy">3</div><div><strong>1803 &ndash; <em>Marbury v. Madison</em>.</strong> The Supreme Court's first exercise of judicial review, striking down an act of Congress, fifteen years after Hamilton had already argued for the power in No. 78.</div></div>
+      <div class="oa-numbered"><div class="circ navy">4</div><div><strong>Aristotle's six constitutions.</strong> Monarchy/tyranny, aristocracy/oligarchy, polity/mob rule; each good form paired with the corrupt version it decays into when rulers serve themselves instead of the common good.</div></div>
+      <div class="oa-numbered"><div class="circ navy">5</div><div><strong>Aristotle's cause of constitutional collapse.</strong> A mismatch between who holds power and honor and who actually deserves it by merit or contribution, provoking the resentment that topples a constitution.</div></div>
+    </div>
+
+    <div class="oa-card navy-top">
+      <div class="oa-kicker">&#10145;&#65039; What You'll Do Next</div>
+      <p>Primary Source 2 (Aristotle, <em>Politics</em>, Books IV&ndash;V) and Primary Source Report 4.24, below.</p>
+    </div>
+  </div>
+  <div class="oa-footer"><div class="l1">Optima Academy Online &middot; HS CIVICS: U.S. GOVERNMENT HONORS &middot; Quarter 1 &middot; Student Lesson Page</div><div class="l2">Lesson 4.22 &middot; The Least Dangerous Branch, and Aristotle on Constitutions That Decay</div></div>
+
+
+  <div class="oa-card navy-top"><div class="oa-kicker">&#10145;&#65039; Next: This Lesson's Assessment</div><p>Primary Source Report 4.24 is assigned in this module in Canvas. If it is not yet visible to you, your teacher has not published it yet; check back or ask your teacher.</p></div>
+
+<script>
+function speakGloss(e, text) {
+  if (e) e.stopPropagation();
+  if (!window.speechSynthesis) return;
+  var u = new SpeechSynthesisUtterance(text);
+  u.rate = 0.85;
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(u);
+}
+</script>
+<script>
+(function () {
+  // One delegated listener drives every in-page widget engine on the page.
+  function clearScope(w) {
+    w.querySelectorAll('.widget-options button').forEach(function (b) {
+      b.classList.remove('selected', 'correct', 'incorrect');
+    });
+    w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+    w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+    w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
+    w.querySelectorAll('details[open]').forEach(function (d) { d.removeAttribute('open'); });
+    w.querySelectorAll('.seq-badge').forEach(function (s) { s.remove(); });
+    w.querySelectorAll('.widget-options button.seq-done').forEach(function (b) { b.classList.remove('seq-done'); });
+    w.querySelectorAll('.widget-feedback.bad').forEach(function (f) { f.classList.remove('bad'); });
+  }
+  document.addEventListener('click', function (e) {
+    // Reset: a flip card wrapper resets only itself; otherwise the whole widget.
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      clearScope(reset.closest('.ow-card-wrap') || reset.closest('.optima-widget'));
+      return;
+    }
+    // Reflective check-in: no right answer, show this option's response.
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    // Single-select rows and scale: data-choice against the row's data-correct.
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right
+        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
+        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+    // Sequence: click the items in order; data-pos is each item's true place (1 to n).
+    var qBtn = e.target.closest('.ow-seq .ow-seq-items button');
+    if (qBtn) {
+      if (qBtn.classList.contains('seq-done')) return;
+      var qw = qBtn.closest('.optima-widget');
+      var items = qw.querySelectorAll('.ow-seq-items button');
+      var next = qw.querySelectorAll('.ow-seq-items button.seq-done').length + 1;
+      var qf = qw.querySelector('.widget-feedback');
+      if (Number(qBtn.dataset.pos) === next) {
+        qBtn.classList.add('seq-done', 'correct');
+        qBtn.insertAdjacentHTML('afterbegin', '<span class="seq-badge">' + next + '</span>');
+        qf.classList.remove('bad');
+        qf.textContent = next === items.length ? (qw.dataset.done || 'All in order.') : (qBtn.dataset.fb || 'Right. What comes next?');
+      } else {
+        qBtn.classList.add('incorrect');
+        setTimeout(function () { qBtn.classList.remove('incorrect'); }, 700);
+        qf.classList.add('bad');
+        qf.textContent = qBtn.dataset.hint || 'Not quite. Try again.';
+      }
+      qf.classList.add('show');
+      return;
+    }
+    // Flip card.
+    var flip = e.target.closest('.ow-flip');
+    if (flip) { flip.classList.toggle('flipped'); return; }
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('ow-flip')) {
+      e.preventDefault();
+      e.target.classList.toggle('flipped');
+    }
+  });
+})();
+</script>
+</body>
+</html>

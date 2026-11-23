@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.2 The Reconstruction Amendments and <em>Plessy v. Ferguson</em> | HS Civics: U.S. Government Honors</title>
+<link rel="stylesheet" href="../../shared/gloss.css">
+<style>
+/* HS Civics U.S. Govt Honors: Master PDF stylesheet
+   Derived from Optima design-system.md. Used only for this print artifact;
+   Canvas-native deployment will use the skill's inline-style templates directly. */
+
+@page { size: letter; margin: 0.6in 0.7in; }
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1a2340;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.page { page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+
+.no-break { page-break-inside: avoid; }
+
+/* ===== Header / Footer (lesson & assignment pages) ===== */
+.oa-header {
+  background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;
+}
+.oa-header-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+.oa-wordmark { font-size: 22px; color: #ffffff; font-weight: 600; }
+.oa-tagline { font-size: 12px; color: #55c8e8; }
+.oa-course-name { font-size: 30px; color: #ffffff; margin-top: 6px; text-transform: uppercase; }
+
+.oa-metastrip {
+  background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;
+}
+.oa-metastrip .cell {
+  flex: 1; min-width: 140px; padding: 10px 16px; border-right: 1px solid #D0D9E8;
+}
+.oa-metastrip .cell:last-child { border-right: none; }
+.oa-metastrip .label { font-size: 10px; color: #6b7a99; margin-bottom: 3px; text-transform: uppercase; letter-spacing: .03em; }
+.oa-metastrip .value { font-size: 15px; color: #0e1c42; }
+.oa-metastrip .subvalue { font-size: 11px; color: #666; }
+
+.oa-body { padding: 18px 34px; }
+
+.oa-titlestrip {
+  background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px;
+  padding: 14px 20px; margin-bottom: 16px;
+  display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.oa-titlestrip .tt-left { min-width: 0; }
+.oa-titlestrip .kicker { font-size: 10px; color: #0e1c42; margin-bottom: 4px; text-transform: uppercase; }
+.oa-titlestrip .title { font-size: 20px; color: #0e1c42; }
+.oa-titlestrip .sub { font-size: 13px; color: #666; }
+
+.time-pill {
+  background: #C7922C; color: #fff; font-size: 13px; padding: 3px 12px;
+  border-radius: 10px; white-space: nowrap; flex-shrink: 0;
+}
+
+.oa-card {
+  background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px;
+  padding: 16px 20px; margin-bottom: 14px;
+}
+.oa-card.gold-top { border-top: 3px solid #C7922C; }
+.oa-card.navy-top { border-top: 3px solid #0E1C42; }
+.oa-card.teal-top { border-top: 3px solid #1B7A6E; }
+.oa-card.maroon-top { border-top: 3px solid #7A2048; }
+.oa-kicker { font-size: 10px; color: #c7922c; margin-bottom: 10px; text-transform: uppercase; letter-spacing: .03em; font-weight: 600; }
+
+.oa-lavender { background: #EEF1F8; border-radius: 8px; padding: 16px 20px; margin-bottom: 14px; }
+.oa-lavender.leftbar { border-left: 5px solid #0E1C42; border-radius: 6px; }
+
+.oa-callout-gold { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 6px; padding: 14px 20px; margin-bottom: 14px; }
+.oa-callout-help { background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 14px 20px; margin-bottom: 14px; }
+.oa-callout-warn { background: #FDECEC; border-left: 5px solid #C0392B; border-top: 3px solid #E74C3C; border-radius: 6px; padding: 14px 20px; margin-bottom: 14px; }
+.oa-callout-m365 { background: #FFF7E6; border-left: 5px solid #8A6D3B; border-radius: 6px; padding: 14px 20px; margin-bottom: 14px; }
+.oa-callout-widget { background: #EFEFEF; border-left: 5px solid #888; border-radius: 6px; padding: 12px 20px; margin-bottom: 14px; font-style: italic; }
+
+.oa-numbered { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+.oa-numbered .circ {
+  min-width: 24px; height: 24px; border-radius: 50%; background: #C7922C; color: #fff;
+  font-size: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.oa-numbered .circ.navy { background: #0E1C42; }
+
+.oa-source-block {
+  border-left: 4px solid #0E1C42; background: #F8F9FC; padding: 14px 18px; margin: 12px 0;
+  font-family: Georgia, "Times New Roman", serif; font-size: 15px; line-height: 1.65;
+}
+.oa-source-cite { font-size: 12px; color: #666; margin-top: 8px; font-style: italic; }
+
+.oa-question { margin-bottom: 14px; }
+.oa-question .qnum { font-weight: 700; color: #0e1c42; }
+.oa-mc-option { margin-left: 20px; }
+.oa-answer-key { background: #F4F6FA; border: 1px dashed #aaa; border-radius: 6px; padding: 10px 14px; font-size: 13px; color: #333; margin-top: 6px; }
+
+.oa-rubric-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 12.5px; }
+.oa-rubric-table th { background: #0E1C42; color: #fff; padding: 6px 8px; text-align: left; }
+.oa-rubric-table td { border: 1px solid #D0D9E8; padding: 6px 8px; vertical-align: top; }
+.oa-rubric-table tr:nth-child(even) td { background: #F4F6FA; }
+
+.oa-footer {
+  background: #0E1C42; border-top: 3px solid #55C8E8; padding: 12px 34px; text-align: center;
+}
+.oa-footer .l1 { font-size: 13px; color: #ffffff; }
+.oa-footer .l2 { font-size: 11px; color: rgba(255,255,255,0.65); }
+
+/* ===== Front matter / TOC ===== */
+.title-page { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 9.5in; text-align: center; }
+.title-page h1 { font-size: 34px; color: #0E1C42; margin-bottom: 6px; }
+.title-page h2 { font-size: 18px; color: #C7922C; font-weight: 400; margin-top: 0; }
+.title-page .badge { margin-top: 40px; font-size: 13px; color: #6b7a99; }
+.title-page .wordmark { font-size: 15px; letter-spacing: .1em; color: #55C8E8; font-weight: 600; margin-bottom: 26px; text-transform: uppercase; }
+.title-page .big-title { font-size: 34px; color: #0E1C42; margin: 0 0 10px 0; }
+.title-page .big-subtitle { font-size: 15px; color: #444; margin: 2px 0; }
+.title-page .title-divider { width: 120px; height: 2px; background: #C7922C; margin: 26px auto; }
+.title-page .title-tag { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #0E1C42; font-weight: 700; margin: 0 0 8px 0; }
+.title-page .title-note { font-size: 13px; color: #6b7a99; max-width: 5in; margin: 0 auto; }
+
+.toc h1 { color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; }
+.toc ul { list-style: none; padding-left: 0; }
+.toc li { margin-bottom: 4px; }
+.toc .toc-module { font-weight: 700; color: #0E1C42; margin-top: 16px; font-size: 16px; }
+.toc .toc-week { font-weight: 600; color: #0E1C42; margin-top: 10px; }
+.toc .toc-item { margin-left: 20px; font-size: 13.5px; }
+.toc a { color: #1a2340; text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+
+h1.section-head { color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 6px; margin-top: 0; }
+h2.sub-head { color: #0E1C42; margin-top: 26px; }
+
+.lesson-prose p { margin: 0 0 12px 0; }
+.lesson-prose .term { font-style: italic; }
+
+.week-divider {
+  background: #0E1C42; color: #fff; padding: 10px 24px; margin: 0 0 16px 0;
+  font-size: 13px; letter-spacing: .04em; text-transform: uppercase;
+}
+
+/* ===== Visual archetypes (Stage 6): inline HTML/CSS diagrams built on the design
+   tokens above, dropped into a lesson's prose where the content earns one. ===== */
+.oa-visual { background: #F8F9FC; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; margin: 16px 0; }
+.oa-visual-label { font-size: 11px; color: #6b7a99; text-transform: uppercase; letter-spacing: .03em; margin-bottom: 12px; }
+
+/* Timeline: a horizontal row of dated events, wraps to stacked cards on narrow screens. */
+.oa-timeline { display: flex; flex-wrap: wrap; gap: 10px; }
+.oa-timeline .tl-event { flex: 1; min-width: 150px; background: #FFFFFF; border: 1px solid #D0D9E8; border-top: 3px solid #C7922C; border-radius: 6px; padding: 10px 14px; }
+.oa-timeline .tl-date { font-size: 13px; color: #C7922C; font-weight: 700; margin-bottom: 4px; }
+.oa-timeline .tl-label { font-size: 14px; color: #0E1C42; font-weight: 600; margin-bottom: 4px; }
+.oa-timeline .tl-desc { font-size: 13px; color: #333; line-height: 1.45; }
+
+/* Ladder: stacked rungs, bottom rung first in the HTML (reads bottom-to-top like a real climb). */
+.oa-ladder { display: flex; flex-direction: column-reverse; gap: 6px; }
+.oa-ladder .rung { background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 5px solid #0E1C42; border-radius: 6px; padding: 8px 14px; display: flex; align-items: center; gap: 10px; }
+.oa-ladder .rung.top { border-left-color: #C7922C; background: #FDF3E3; }
+.oa-ladder .rung-title { font-size: 14px; color: #0E1C42; font-weight: 700; min-width: 130px; }
+.oa-ladder .rung-desc { font-size: 13px; color: #333; }
+
+/* Three-branch: a row of three labeled boxes with a shared "checks" note beneath. */
+.oa-branches { display: flex; flex-wrap: wrap; gap: 12px; }
+.oa-branches .branch { flex: 1; min-width: 160px; background: #FFFFFF; border: 1px solid #D0D9E8; border-top: 4px solid #0E1C42; border-radius: 8px; padding: 12px 14px; }
+.oa-branches .branch-title { font-size: 15px; color: #0E1C42; font-weight: 700; margin-bottom: 6px; }
+.oa-branches .branch-desc { font-size: 13.5px; color: #333; line-height: 1.45; }
+.oa-branches .branch-check { font-size: 12px; color: #6b7a99; margin-top: 8px; border-top: 1px dashed #D0D9E8; padding-top: 6px; }
+
+/* Comparison: two (or three) columns side by side under a shared header row. */
+.oa-compare { display: flex; flex-wrap: wrap; gap: 12px; }
+.oa-compare .col { flex: 1; min-width: 180px; background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; overflow: hidden; }
+.oa-compare .col-head { background: #0E1C42; color: #fff; font-size: 13px; padding: 8px 14px; }
+.oa-compare .col.emphasis .col-head { background: #C7922C; }
+.oa-compare .col-body { padding: 10px 14px; }
+.oa-compare .col-row { font-size: 13.5px; color: #333; padding: 6px 0; border-bottom: 1px solid #EEF1F8; }
+.oa-compare .col-row:last-child { border-bottom: none; }
+
+/* Annotated mockup: a bordered frame with labeled callout rows, for a document/structure diagram. */
+.oa-mockup { background: #FFFFFF; border: 2px solid #0E1C42; border-radius: 8px; padding: 14px 18px; }
+.oa-mockup .mockup-row { display: flex; align-items: flex-start; gap: 10px; padding: 6px 0; border-bottom: 1px dashed #D0D9E8; }
+.oa-mockup .mockup-row:last-child { border-bottom: none; }
+.oa-mockup .mockup-tag { background: #EEF1F8; color: #0E1C42; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px; white-space: nowrap; }
+.oa-mockup .mockup-text { font-size: 13.5px; color: #333; line-height: 1.45; }
+
+/* Commit-then-reveal: <details> styled to match the callout family. The visible <summary>
+   always carries the instruction; the hidden panel holds only the check/answer. */
+.oa-reveal { background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 14px 0; }
+.oa-reveal summary { font-size: 15px; color: #0E1C42; cursor: pointer; }
+.oa-reveal summary::marker { color: #C7922C; }
+.oa-reveal .reveal-body { font-size: 14px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8; }
+
+/* In-page widget palette (optima-lesson-format references/widgets.md). Emitted once per lesson
+   page that contains .optima-widget. Do not hand-edit generated pages; edit this file. */
+.optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; font-style: normal; }
+.widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; text-transform: uppercase; }
+.widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+.widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+.widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+.widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+.widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+.widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+.widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+.widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+.widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+.widget-feedback.show { display: block; }
+.row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+.row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+.row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+.widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+.widget-reset:hover { background: #FDF3E3; }
+.ow-scale .widget-options { justify-content: space-between; }
+.ow-scale .widget-options button { flex: 1; text-align: center; }
+.ow-seq-items { flex-direction: column; }
+.ow-seq-items button { text-align: left; width: 100%; line-height: 1.45; }
+.seq-badge { display: inline-block; background: #0E1C42; color: #FFFFFF; border-radius: 50%; width: 22px; height: 22px; line-height: 22px; text-align: center; font-size: 12px; margin-right: 8px; }
+.widget-feedback.bad { border-left-color: #C0392B; }
+.ow-cards { display: flex; flex-wrap: wrap; gap: 12px; }
+.ow-card-wrap { flex: 1 1 200px; min-width: 180px; }
+.ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; min-height: 84px; display: flex; align-items: center; justify-content: center; flex-direction: column; }
+.ow-flip:hover, .ow-flip:focus { border-color: #55C8E8; outline: none; }
+.ow-flip .ow-flip-back { display: none; color: #1a2340; }
+.ow-flip.flipped .ow-flip-front { display: none; }
+.ow-flip.flipped .ow-flip-back { display: block; }
+.ow-flip-hint { font-size: 11px; color: #6b7a99; margin-top: 6px; }
+.ow-flip.flipped .ow-flip-hint { display: none; }
+
+</style>
+</head>
+<body>
+<div class="oa-header">
+    <div class="oa-header-row"><div style="width:36px; height:36px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online" style="width:32px; height:26px; object-fit:contain;" /></div><div class="oa-wordmark">Optima Academy Online</div></div>
+    <div class="oa-tagline">An Education Experience Company</div>
+    <div class="oa-course-name">HS Civics: U.S. Government Honors</div>
+  </div>
+  <div class="oa-metastrip">
+    <div class="cell"><div class="label">Quarter</div><div class="value">Quarter 2</div></div><div class="cell"><div class="label">Module</div><div class="value">Module 8</div><div class="subvalue">Civil Rights</div></div>
+    <div class="cell"><div class="label">Lesson</div><div class="value">Lesson 8.2</div></div>
+    <div class="cell"><div class="label">Anchor Text</div><div class="value" style="font-style:italic;">Plessy v. Ferguson</div><div class="subvalue">163 U.S. 537 (1896)</div></div>
+    <div class="cell"><div class="label">Module Theme</div><div class="value">Civil Rights</div></div>
+  </div>
+  <div class="oa-body">
+    <div class="oa-titlestrip"><div class="tt-left"><div class="kicker">Lesson 8.2</div><div class="title">The Reconstruction Amendments and <em>Plessy v. Ferguson</em></div></div><span class="time-pill">15 min</span></div>
+    <div class="oa-glossary-box"><div class="oa-kicker">Glossary of Subject Vocabulary</div><p style="font-size:13px; color:#555; margin:2px 0 10px;">A few words below are worth reviewing before you read.</p><div class="gloss-entry"><span class="gloss-term">equal protection</span><span class="gloss-def">The Fourteenth Amendment's guarantee that no state may deny any person the equal protection of its laws.</span></div><div class="gloss-entry"><span class="gloss-term">impartial jury</span><span class="gloss-def">The Sixth Amendment guarantee of a jury with no bias for or against the defendant, drawn from the community where the crime occurred.</span></div><div class="gloss-entry"><span class="gloss-term">reasonable suspicion</span><span class="gloss-def">A lower legal standard than probable cause, requiring specific, articulable facts suggesting a person may be involved in criminal activity, enough to justify a brief stop.</span></div><div class="gloss-entry"><span class="gloss-term">separate but equal</span><span class="gloss-def">The doctrine, established in Plessy v. Ferguson and overturned in Brown v. Board of Education, that racially segregated facilities did not violate equal protection so long as they were formally equal.</span></div><div class="gloss-entry"><span class="gloss-term">speedy and public trial</span><span class="gloss-def">The Sixth Amendment guarantee that a criminal trial happen without unreasonable delay and be open to public observation.</span></div></div>
+
+
+    <div class="oa-card gold-top">
+      <div class="oa-kicker">&#128214; What You Are Reading Today</div>
+      <p style="font-style:italic; margin-bottom:2px;">Plessy v. Ferguson</p>
+      <p style="color:#555; margin-bottom:8px;">U.S. Supreme Court, decided 1896</p>
+      <p><strong>Reading:</strong> How the same Fourteenth Amendment written to guarantee former slaves equal citizenship became, within a single generation, the legal instrument the Supreme Court used to bless state-mandated racial segregation, and the lone justice who said, at the time, that the Court had gotten it wrong.</p>
+    </div>
+
+    <div class="oa-card">
+      <div class="oa-kicker">&#127919; By the End of This Lesson You Will Be Able To&hellip;</div>
+      <div class="oa-numbered"><div class="circ">1</div><div>State what each of the three Reconstruction Amendments did, and explain specifically why the Fourteenth Amendment's Equal Protection Clause is the provision at stake in this module's cases.</div></div>
+      <div class="oa-numbered"><div class="circ">2</div><div>Narrate the facts of Homer Plessy's arrest and explain the constitutional question Louisiana's separate-car law forced the Court to answer.</div></div>
+      <div class="oa-numbered"><div class="circ">3</div><div>State the majority's "separate but equal" holding precisely, explain why it was a serious injustice in practice and not merely in theory, and summarize the reasoning of Justice Harlan's dissent.</div></div>
+    </div>
+
+    <div class="oa-card teal-top">
+      <div class="oa-kicker">&#127917; Before We Begin</div>
+      <p>It is June 7, 1892, on the East Louisiana Railway. A shoemaker named Homer Plessy, seven-eighths white and one-eighth Black by the law's own accounting, has just bought a first-class ticket and taken a seat in the car reserved for white passengers. Nothing about this is an accident. A group of Black and Creole professionals in New Orleans arranged every detail in advance, down to notifying the conductor who Plessy really was and hiring a detective to make the arrest the moment he refused to move. They want this exact confrontation, because they want a court, any court, to answer a question the Fourteenth Amendment was supposed to have already settled twenty-four years earlier: can a state sort its own citizens by race and still call the result equal under the law?</p>
+    </div>
+
+    <div class="oa-card lesson-prose">
+      <p>Begin with three amendments, ratified in the five years after a war that had killed roughly three-quarters of a million Americans. The <strong class="term-entity" tabindex="0">Thirteenth Amendment<span class="gloss-tip">The 1865 amendment abolishing slavery throughout the United States.</span></strong> (1865) abolished slavery and involuntary servitude throughout the United States, closing the door on an institution the Constitution had, in 1787, left standing. The <strong class="term-entity" tabindex="0">Fourteenth Amendment<span class="gloss-tip">The 1868 amendment guaranteeing citizenship to all persons born in the United States and equal protection of the laws.</span></strong> (1868) did several things at once: it made every person born or naturalized in the United States a citizen, of the nation and of the state where they lived; it forbade any state to deprive a person of life, liberty, or property "without due process of law"; and it declared that no state may "deny to any person within its jurisdiction the <strong class="term-subject" tabindex="0">equal protection<span class="gloss-tip">The Fourteenth Amendment's guarantee that no state may deny any person the equal protection of its laws.</span></strong> of the laws." The <strong class="term-entity" tabindex="0">Fifteenth Amendment<span class="gloss-tip">The 1870 amendment prohibiting the denial of the vote on the basis of race.</span></strong> (1870) forbade the states or the federal government from denying the right to vote "on account of race, color, or previous condition of servitude." Together these are usually called the <strong class="term-entity" tabindex="0">Reconstruction Amendments<span class="gloss-tip">The Thirteenth, Fourteenth, and Fifteenth Amendments, adopted after the Civil War to abolish slavery and secure citizenship and voting rights for freed Black Americans.</span></strong>, and they were written for an explicit purpose: to make certain that the roughly four million people freed by the Thirteenth Amendment would be citizens in fact, not merely in name, and that no state could reduce them to a second, lesser class of person under the law.</p>
+
+      <div class="oa-visual">
+        <div class="oa-visual-label">From Reconstruction to Plessy</div>
+        <div class="oa-timeline">
+          <div class="tl-event"><div class="tl-date">1865</div><div class="tl-label">13th Amendment</div><div class="tl-desc">Abolishes slavery and involuntary servitude.</div></div>
+          <div class="tl-event"><div class="tl-date">1868</div><div class="tl-label">14th Amendment</div><div class="tl-desc">Guarantees citizenship and equal protection of the laws.</div></div>
+          <div class="tl-event"><div class="tl-date">1870</div><div class="tl-label">15th Amendment</div><div class="tl-desc">Forbids denying the vote on account of race.</div></div>
+          <div class="tl-event"><div class="tl-date">1896</div><div class="tl-label"><em>Plessy v. Ferguson</em></div><div class="tl-desc">The Court reads "equal protection" to permit state-mandated racial separation.</div></div>
+        </div>
+      </div>
+
+      <p>That purpose is the backdrop you need to make sense of what happened next, because the case this lesson centers on is not a case about an ambiguous constitutional question. It is a case about whether the Fourteenth Amendment's Equal Protection Clause actually meant what it said, tested against a law built for the specific purpose of separating citizens by race.</p>
+
+      <div class="optima-widget ow-reflect ow-scale">
+        <div class="widget-kicker">&#9889; Place it on the line</div>
+        <div class="widget-question">A state requires separate facilities for citizens of different races and declares them equal. How confident are you that separation can ever be equal? (No wrong answer. Place yourself, then read on.)</div>
+        <div class="widget-options">
+          <button data-response="That is the premise the majority will accept in 1896: separation is fine so long as the facilities are substantially equal. Watch what the lesson says happened in practice.">Very confident it can</button>
+          <button data-response="You are close to the majority's premise, with some room for doubt. The question is whether &quot;equal&quot; survived contact with how the system actually worked.">Somewhat confident</button>
+          <button data-response="A fair place to start. The evidence in this lesson is about what &quot;separate&quot; looked like in practice across the South.">Not sure</button>
+          <button data-response="You lean toward Justice Harlan's side. Read how he argued that the law's real purpose was not neutral separation.">Somewhat doubtful</button>
+          <button data-response="That is close to Harlan's lone dissent, which saw the law as an assertion of racial dominance, not neutral separation. Notice what the majority said in reply.">Very doubtful</button>
+        </div>
+        <div class="widget-feedback"></div>
+        <button class="widget-reset">Reset</button>
+      </div>
+
+      <h2 class="sub-head" style="font-size:17px; margin-top:20px;">A Train Car in Louisiana</h2>
+      
+    <div class="oa-glossary-box foreign-vocab"><div class="oa-kicker">Foreign Language Vocabulary</div><div class="gloss-entry"><span class="gloss-term">Comité des Citoyens</span><span class="gloss-pron">koh-mee-TAY day see-twa-YEN</span> <button class="gloss-speak" onclick="speakGloss(event,'Comité des Citoyens, koh-mee-TAY day see-twa-YEN')" aria-label="Hear pronunciation">&#128266;</button><span class="gloss-def">The Citizens' Committee, a group of Black and Creole professionals in New Orleans who organized the test case that became Plessy v. Ferguson.</span></div></div>
+<p>In 1890, the Louisiana legislature passed the Separate Car Act, requiring railroad companies to provide "equal but separate accommodations" for white and Black passengers and making it a crime for a passenger to sit in a car not assigned to his race. The law was resented not only by Black and Creole New Orleans but, for entirely different reasons, by the railroads themselves: running a second, often nearly empty car just to keep the races apart was an expense the East Louisiana Railroad had no wish to bear. A group of Black and Creole professionals in New Orleans, organized as the Citizens' Committee to Test the Constitutionality of the Separate Car Law (the <em class="term" tabindex="0">Comité des Citoyens<span class="gloss-tip">The Citizens' Committee, a group of Black and Creole professionals in New Orleans who organized the test case that became Plessy v. Ferguson. <button class="gloss-speak" onclick="speakGloss(event,'Comité des Citoyens, koh-mee-TAY day see-twa-YEN')" aria-label="Hear pronunciation">&#128266;</button></span></em>), deliberately arranged a test case to challenge the statute in court, and found a willing partner in the railroad itself. The Committee selected <strong>Homer Plessy</strong>, one of its own members, a shoemaker who was, by the racial classification of the time, seven-eighths white and one-eighth Black, and who could ordinarily have passed unnoticed in a whites-only car. That was the point: the Committee wanted a case that would force the courts to confront the law's logic directly, not a case complicated by visible appearance.</p>
+
+      <p>None of what followed was spontaneous. On June 7, 1892, Plessy purchased a first-class ticket on the East Louisiana Railway and sat in the car reserved for white passengers, exactly as planned. The conductor had been told in advance who Plessy was and knew him by sight; he ordered Plessy to the car reserved for Black passengers regardless of Plessy's appearance, and a private detective, hired for the occasion, stood ready and made the actual arrest once Plessy, following the arrangement, declined to move. This was, in other words, a coordinated test case staged jointly by the Committee, its chosen defendant, and the railroad running the train, engineered precisely so the resulting arrest would present the courts with the cleanest possible version of the constitutional question. The case against him went to trial before Judge John H. Ferguson of the Orleans Parish criminal court, who ruled that Louisiana could constitutionally regulate railway accommodations within its own borders. Plessy appealed, and the case, <em>Plessy v. Ferguson</em>, reached the United States Supreme Court in 1896.</p>
+
+      <h2 class="sub-head" style="font-size:17px; margin-top:20px;">"Separate but Equal"</h2>
+      <p>The Court ruled against Plessy, 7 to 1. Writing for the majority, Justice Henry Billings Brown held that Louisiana's law did not violate the Fourteenth Amendment. His reasoning ran roughly as follows: the Fourteenth Amendment guaranteed the equality of citizens before the law, but it did not, in his view, abolish distinctions based on color, nor was it intended to force "commingling of the two races" in ways "unsatisfactory to either." A state law requiring separate facilities was constitutional, the majority held, so long as the separate facilities provided were substantially <em>equal</em>. This is the doctrine now known as <strong class="term-subject" tabindex="0">separate but equal<span class="gloss-tip">The doctrine, established in Plessy v. Ferguson and overturned in Brown v. Board of Education, that racially segregated facilities did not violate equal protection so long as they were formally equal.</span></strong>: state-mandated racial segregation does not, by itself, violate the Equal Protection Clause, provided the separated facilities are nominally equivalent.</p>
+
+      <p>Justice Brown went further, and this part of the opinion deserves to be read as plainly as it was written, because it shows the majority's reasoning at its weakest. Brown wrote that if Black passengers felt the Separate Car Act stamped them with a "badge of inferiority," that feeling arose "solely because the colored race chooses to put that construction upon it"; that is, the majority located the injury not in the law itself but in the feelings of the people the law targeted. He also argued, by analogy, that laws requiring separate schools for white and Black children were already widely accepted "even by courts of States where the political rights of the colored race have been longest and most earnestly enforced," treating existing segregation as evidence of its own legitimacy.</p>
+
+      <p>State this plainly, because softening it would be dishonest: in practice, "separate" facilities across the American South were almost never actually equal. Black train cars, schools, courthouses, and public accommodations were, with very rare exception, underfunded, inferior, and deliberately built to communicate and enforce a racial hierarchy, not merely to keep the races physically apart. <em>Plessy</em> did not create Southern segregation, which was already spreading rapidly through state law by the 1890s, but it gave that segregation the Supreme Court's constitutional blessing. For the next fifty-eight years, <em>Plessy</em> stood as the governing precedent that let states construct and defend an entire legal architecture of racial separation (the system historians call <strong class="term-entity" tabindex="0">Jim Crow<span class="gloss-tip">The system of state and local laws enforcing racial segregation and disenfranchisement across the American South from the late 1800s into the 1960s.</span></strong>) in schools, transportation, housing, voting, and public life generally, all while claiming compliance with the very Equal Protection Clause written to prevent exactly this outcome.</p>
+
+    </div>
+
+    <div class="oa-callout-widget" style="background:#fff; border:1px solid #D0D9E8; border-left:5px solid #0E1C42; border-radius:6px; padding:14px 16px; font-style:normal;">
+      <div class="oa-kicker" style="color:#0E1C42;">Interactive: The Case, Station by Station</div>
+      <p>Follow the case from the Louisiana statute to the Supreme Court. At each station, answer from what you have read, then move on.</p>
+      <div style="position:relative; width:100%; max-width:900px; margin:10px auto 4px;">
+        <iframe src="../../widgets/plessy-case-path.html" title="The Case, Station by Station" style="width:100%; height:600px; border:1px solid #D0D9E8; border-radius:8px;" loading="lazy"></iframe>
+      </div>
+      <p style="font-size:12px; color:#6b7a99; margin-top:6px;">If the activity above does not load, <a href="../../widgets/plessy-case-path.html" target="_blank" rel="noopener">open it in a new tab</a>.</p>
+    </div>
+
+    <div class="oa-card lesson-prose">
+      <h2 class="sub-head" style="font-size:17px; margin-top:20px;">Harlan's Dissent</h2>
+      <p>One justice disagreed, and disagreed in terms that read, from this distance, as remarkably clear-sighted. <strong>Justice John Marshall Harlan</strong>, a former slaveholder from Kentucky who had come to oppose segregation as a matter of constitutional principle, wrote alone in dissent. Harlan argued that the Louisiana law's actual purpose and effect was not neutral separation but the assertion of racial dominance: "Every one knows that the statute in question had its origin in the purpose... to exclude colored people from coaches occupied by or assigned to white persons," he wrote, and no one would mistake its purpose if the races were reversed. He rejected the majority's premise that a law could treat citizens differently by race and still satisfy equal protection merely because the facilities were labeled equal. Most famously, Harlan wrote that "our Constitution is color-blind, and neither knows nor tolerates classes among citizens," and warned that the majority's decision would prove "quite as pernicious as the decision made by this tribunal in the Dred Scott case"; a direct, pointed comparison to the Court's other great constitutional failure. Harlan's dissent commanded no majority in 1896. It would take fifty-eight years, and a different Court, for his reasoning to become the law of the land.</p>
+
+      <div class="optima-widget ow-select">
+        <div class="widget-kicker">&#9889; Try it &middot; Whose words are these?</div>
+        <div class="widget-question">Each line comes from one of three places. Pick the source.</div>
+
+        <div class="widget-row" data-correct="1" data-fb="Right. This is Harlan's most famous line, from his lone dissent." data-hint="This line belongs to the one justice who disagreed with the Court.">
+          <div class="widget-row-prompt">1. "Our Constitution is color-blind, and neither knows nor tolerates classes among citizens."</div>
+          <div class="widget-options">
+            <button data-choice="0">The majority opinion (Justice Brown)</button>
+            <button data-choice="1">The dissent (Justice Harlan)</button>
+            <button data-choice="2">The Fourteenth Amendment itself</button>
+          </div>
+        </div>
+
+        <div class="widget-row" data-correct="2" data-fb="Right. That is the text of the Fourteenth Amendment, the clause both sides were arguing over." data-hint="This is not an opinion at all. It is the sentence the justices were interpreting.">
+          <div class="widget-row-prompt">2. No state may "deny to any person within its jurisdiction the equal protection of the laws."</div>
+          <div class="widget-options">
+            <button data-choice="0">The majority opinion (Justice Brown)</button>
+            <button data-choice="1">The dissent (Justice Harlan)</button>
+            <button data-choice="2">The Fourteenth Amendment itself</button>
+          </div>
+        </div>
+
+        <div class="widget-row" data-correct="0" data-fb="Right. Justice Brown located the injury in the feelings of the people the law targeted, not in the law itself." data-hint="Which side wanted to say the law itself did no harm?">
+          <div class="widget-row-prompt">3. Any "badge of inferiority" exists "solely because the colored race chooses to put that construction upon it."</div>
+          <div class="widget-options">
+            <button data-choice="0">The majority opinion (Justice Brown)</button>
+            <button data-choice="1">The dissent (Justice Harlan)</button>
+            <button data-choice="2">The Fourteenth Amendment itself</button>
+          </div>
+        </div>
+
+        <div class="widget-row" data-correct="1" data-fb="Right. Harlan compared the majority's decision to the Court's other great constitutional failure." data-hint="Only one justice would compare the decision to Dred Scott.">
+          <div class="widget-row-prompt">4. This decision will prove "quite as pernicious as the decision made by this tribunal in the Dred Scott case."</div>
+          <div class="widget-options">
+            <button data-choice="0">The majority opinion (Justice Brown)</button>
+            <button data-choice="1">The dissent (Justice Harlan)</button>
+            <button data-choice="2">The Fourteenth Amendment itself</button>
+          </div>
+        </div>
+
+        <button class="widget-reset">Reset</button>
+      </div>
+    </div>
+
+    <div class="oa-card">
+      <div class="oa-kicker">&#128203; What You Need for This Lesson</div>
+      <div class="oa-numbered"><div class="circ navy">&#9654;</div><div>This lesson page (above)</div></div>
+      <div class="oa-numbered"><div class="circ navy">&#9654;</div><div>Reading this lesson <span class="time-pill">15 min</span></div></div>
+    </div>
+
+    <div class="oa-card navy-top">
+      <div class="oa-kicker">&#10145;&#65039; What You'll Do Next</div>
+      <div class="oa-numbered"><div class="circ navy">1</div><div><strong>Reading Quiz 8.3</strong>: a short, inference-based check on this lesson.</div></div>
+    </div>
+  </div>
+  <div class="oa-footer"><div class="l1">Optima Academy Online &middot; HS CIVICS: U.S. GOVERNMENT HONORS &middot; Quarter 2 &middot; Student Lesson Page</div><div class="l2">Lesson 8.2 &middot; The Reconstruction Amendments and Plessy v. Ferguson</div></div>
+
+
+  <div class="oa-card navy-top"><div class="oa-kicker">&#10145;&#65039; Next: This Lesson's Assessment</div><p>Reading Quiz 8.3: The Reconstruction Amendments and <em>Plessy v. Ferguson</em> is assigned in this module in Canvas. If it is not yet visible to you, your teacher has not published it yet; check back or ask your teacher.</p></div>
+
+<script>
+function speakGloss(e, text) {
+  if (e) e.stopPropagation();
+  if (!window.speechSynthesis) return;
+  var u = new SpeechSynthesisUtterance(text);
+  u.rate = 0.85;
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(u);
+}
+</script>
+<script>
+(function () {
+  // One delegated listener drives every in-page widget engine on the page.
+  function clearScope(w) {
+    w.querySelectorAll('.widget-options button').forEach(function (b) {
+      b.classList.remove('selected', 'correct', 'incorrect');
+    });
+    w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+    w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+    w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
+    w.querySelectorAll('details[open]').forEach(function (d) { d.removeAttribute('open'); });
+    w.querySelectorAll('.seq-badge').forEach(function (s) { s.remove(); });
+    w.querySelectorAll('.widget-options button.seq-done').forEach(function (b) { b.classList.remove('seq-done'); });
+    w.querySelectorAll('.widget-feedback.bad').forEach(function (f) { f.classList.remove('bad'); });
+  }
+  document.addEventListener('click', function (e) {
+    // Reset: a flip card wrapper resets only itself; otherwise the whole widget.
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      clearScope(reset.closest('.ow-card-wrap') || reset.closest('.optima-widget'));
+      return;
+    }
+    // Reflective check-in: no right answer, show this option's response.
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    // Single-select rows and scale: data-choice against the row's data-correct.
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right
+        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
+        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+    // Sequence: click the items in order; data-pos is each item's true place (1 to n).
+    var qBtn = e.target.closest('.ow-seq .ow-seq-items button');
+    if (qBtn) {
+      if (qBtn.classList.contains('seq-done')) return;
+      var qw = qBtn.closest('.optima-widget');
+      var items = qw.querySelectorAll('.ow-seq-items button');
+      var next = qw.querySelectorAll('.ow-seq-items button.seq-done').length + 1;
+      var qf = qw.querySelector('.widget-feedback');
+      if (Number(qBtn.dataset.pos) === next) {
+        qBtn.classList.add('seq-done', 'correct');
+        qBtn.insertAdjacentHTML('afterbegin', '<span class="seq-badge">' + next + '</span>');
+        qf.classList.remove('bad');
+        qf.textContent = next === items.length ? (qw.dataset.done || 'All in order.') : (qBtn.dataset.fb || 'Right. What comes next?');
+      } else {
+        qBtn.classList.add('incorrect');
+        setTimeout(function () { qBtn.classList.remove('incorrect'); }, 700);
+        qf.classList.add('bad');
+        qf.textContent = qBtn.dataset.hint || 'Not quite. Try again.';
+      }
+      qf.classList.add('show');
+      return;
+    }
+    // Flip card.
+    var flip = e.target.closest('.ow-flip');
+    if (flip) { flip.classList.toggle('flipped'); return; }
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('ow-flip')) {
+      e.preventDefault();
+      e.target.classList.toggle('flipped');
+    }
+  });
+})();
+</script>
+</body>
+</html>
